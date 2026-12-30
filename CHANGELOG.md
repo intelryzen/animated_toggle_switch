@@ -1,3 +1,8 @@
+## 1.0.0 (2026-12-30)
+
+- **BREAKING**: Migrates from `package:flutter/material.dart` and `package:flutter/cupertino.dart` to standalone `package:material_ui` and `package:cupertino_ui` packages.
+  If your app has not migrated yet, see [Using migrated dependencies in an unmigrated app](https://docs.flutter.dev/release/breaking-changes/material-ui-and-cupertino-ui#using-migrated-dependencies-in-an-unmigrated-app).
+
 ## 0.8.7 (2026-01-09)
 
 - fixes [#69](https://github.com/splashbyte/animated_toggle_switch/issues/69)
